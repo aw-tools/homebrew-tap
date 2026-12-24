@@ -11,25 +11,25 @@ class AwCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aw-tools/aw-cli/releases/download/v0.7.1/aw-aarch64-apple-darwin.tar.gz"
-      sha256 "ce7b01cef80e0e15cd22a5b4f3d5e40f21900f963c84957ed2211346ea5dd84c"
+      url "https://github.com/aw-tools/aw-cli/releases/download/v0.8.0/aw-aarch64-apple-darwin.tar.gz"
+      sha256 "4b132e1cbf6a6bfa1e2d2ead2929cdeb0bd22fb6e9565eb6dd2945d69aa9bc79"
     end
 
     on_intel do
-      url "https://github.com/aw-tools/aw-cli/releases/download/v0.7.1/aw-x86_64-apple-darwin.tar.gz"
-      sha256 "3cfc052386c25d7450a3f840c51b7cb4cce001067abc87879e20820acfb80dff"
+      url "https://github.com/aw-tools/aw-cli/releases/download/v0.8.0/aw-x86_64-apple-darwin.tar.gz"
+      sha256 "1fe107566458bf22bc75fbda417453878f6c7e33e10af43e6d042c13d3d56fa4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aw-tools/aw-cli/releases/download/v0.7.1/aw-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c9bf55c167a7c0fa95f99cde5511aa7c07ba61a6ec06c474cd19b756f7a65b2f"
+      url "https://github.com/aw-tools/aw-cli/releases/download/v0.8.0/aw-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a9f76f0722e280071e45eebe1549ca8a5d5b688f09aaa91364fb4b70b0527653"
     end
 
     on_intel do
-      url "https://github.com/aw-tools/aw-cli/releases/download/v0.7.1/aw-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "02f727ce280a62f6db7c82aa51fc12d79764d0ac92356ec2830041232240f88b"
+      url "https://github.com/aw-tools/aw-cli/releases/download/v0.8.0/aw-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b5fdf3d0aca7bab819eacbff90093a66eb6f866f9d836b5145ea83b6394c13e9"
     end
   end
 
